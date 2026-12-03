@@ -22,7 +22,7 @@ const cormorant = Cormorant_Garamond({
 })
 
 export const metadata: Metadata = {
-  title: "DrishX — Wholesale Optical Lenses | Official Platform",
+  title: "DrishX | Wholesale Optical Lenses | Official Platform",
   description: "Browse live factory inventory, order prescription and stock uncut lenses straight from your counter desktop or mobile phone, and track every dispatch in real time.",
 }
 

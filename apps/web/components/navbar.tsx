@@ -25,8 +25,8 @@ export function Navbar() {
           <a className="transition-colors hover:text-[#EAF0FA]" href="#dual-screens">
             Apps
           </a>
-          <a className="transition-colors hover:text-[#EAF0FA]" href="#dock">
-            Support
+          <a className="transition-colors hover:text-[#EAF0FA]" href="#wholesale-contact">
+            Contact
           </a>
           <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy-policy">
             Privacy Policy

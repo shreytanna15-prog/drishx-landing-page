@@ -243,5 +243,6 @@ Slightly softer modern radii: buttons ~10–12px, stages/cards ~16px. Consistent
 - Invent blue-gray Material surfaces or white text on amber
 - Use purple AI-SaaS gradients, fake logos, fake metrics strips, chip spam
 - Fill the first viewport with cards, stats, and badges
+- Add eyebrow/status **pills**, pulsing dots in chips, or shield/check/lock “reassurance” lines under CTAs — common AI-slop chrome; keep hero to brand + headline + support + CTAs only
 - Overlay stickers on character stages
 - Build signup/KYC or admin-dashboard screenshot walls on the landing

@@ -1,175 +1,220 @@
 "use client"
 
 import * as React from "react"
-import { MessageCircle, Phone, Mail, Send } from "lucide-react"
+import { Mail, MessageCircle, Phone, Send } from "lucide-react"
 
 export function ContactSection() {
   const [formData, setFormData] = React.useState({
+    name: "",
+    email: "",
     shopName: "",
-    contactPerson: "",
-    city: "",
-    volume: "",
+    message: "",
   })
+  const [submitted, setSubmitted] = React.useState(false)
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    alert("Inquiry submitted! We will contact your optical dispensary shortly.")
+    setSubmitted(true)
   }
 
   return (
-    <section className="w-full border-b border-[#F0A132]/10 px-6 py-24 lg:px-12" id="wholesale-contact">
+    <section
+      className="w-full border-b border-[#F0A132]/10 px-6 py-24 lg:px-12"
+      id="wholesale-contact"
+    >
       <div className="mx-auto max-w-7xl">
-        <div className="mx-auto mb-16 max-w-2xl text-center">
+        <div className="mx-auto mb-14 max-w-2xl text-center">
           <div className="mb-3 font-mono text-xs tracking-widest text-[#F0A132] uppercase">
             [ REACH THE DESK ]
           </div>
           <h2 className="font-heading mb-4 text-4xl font-normal tracking-tight text-[#EAF0FA] sm:text-5xl">
-            Direct Wholesale Inquiries.
+            Talk to the Desk.
           </h2>
-          <p className="text-base text-[#AAB2C0]">
-            Need custom lab pricing or bulk shop onboarding? Connect directly with our team.
+          <p className="text-base leading-relaxed text-[#AAB2C0]">
+            Bulk onboarding, catalog pricing, or a quick question. Reach us directly or leave a
+            short note.
           </p>
         </div>
 
-        <div className="relative overflow-hidden rounded-3xl border border-[#F0A132]/25 bg-[#0F1620] p-8 shadow-2xl backdrop-blur-xl sm:p-12">
-          <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#F0A132]/10 blur-3xl" />
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
+          {/* Card 1: Direct details */}
+          <div className="flex flex-col justify-between rounded-3xl border border-[#F0A132]/25 bg-[#0F1620] p-8 sm:p-10 lg:col-span-5">
+            <div>
+              <h3 className="font-heading mb-2 text-2xl font-normal text-[#EAF0FA]">
+                Reach us directly
+              </h3>
+              <p className="mb-10 text-sm leading-relaxed text-[#AAB2C0]">
+                Prefer a call or chat? Use the channels below. We typically reply the same
+                business day.
+              </p>
 
-          <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
-            {/* Left Column: Direct channels */}
-            <div className="flex flex-col justify-between gap-6 border-b border-white/[0.08] pb-8 lg:col-span-5 lg:border-r lg:border-b-0 lg:pr-10 lg:pb-0">
-              <div>
-                {/* WhatsApp CTA */}
+              <div className="space-y-6">
                 <a
-                  className="group mb-5 flex items-center gap-4 rounded-2xl border border-[#F0A132]/30 bg-[#0B0F14] p-5 shadow-lg transition-all hover:border-[#F0A132]"
-                  href="https://wa.me/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  className="group flex items-start gap-4 transition-colors"
+                  href="mailto:orders@drishx.com"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-400/30 bg-emerald-400/10">
-                    <MessageCircle className="h-6 w-6 text-emerald-400" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-[#EAF0FA] transition-colors group-hover:text-[#F0A132]">
-                      Chat on WhatsApp Desk
-                    </div>
-                    <div className="mt-0.5 text-xs text-[#AAB2C0]">
-                      Instant Response under 5 mins
-                    </div>
-                  </div>
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
+                    <Mail className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <span className="block text-sm font-medium text-[#AAB2C0]">Email</span>
+                    <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
+                      orders@drishx.com
+                    </span>
+                  </span>
                 </a>
 
-                {/* Direct info cards */}
-                <div className="space-y-4 font-mono text-xs">
-                  <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-[#0B0F14]/60 p-4">
-                    <Phone className="h-5 w-5 text-[#F0A132]" />
-                    <div>
-                      <div className="text-[10px] text-[#AAB2C0] uppercase">
-                        Direct Wholesale Hotline
-                      </div>
-                      <div className="mt-0.5 text-sm font-semibold text-[#EAF0FA]">
-                        +1 (800) 492-DRISHX
-                      </div>
-                      <div className="mt-0.5 text-[10px] text-[#AAB2C0]/70">
-                        Mon–Sat, 9:00 AM – 9:00 PM EST
-                      </div>
-                    </div>
-                  </div>
+                <a
+                  className="group flex items-start gap-4 transition-colors"
+                  href="tel:+18004923747"
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
+                    <Phone className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <span className="block text-sm font-medium text-[#AAB2C0]">Phone</span>
+                    <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
+                      +1 (800) 492-DRISHX
+                    </span>
+                    <span className="mt-1 block text-xs text-[#AAB2C0]">
+                      Mon-Sat, 9:00 AM - 9:00 PM
+                    </span>
+                  </span>
+                </a>
 
-                  <div className="flex items-center gap-3 rounded-xl border border-white/[0.06] bg-[#0B0F14]/60 p-4">
-                    <Mail className="h-5 w-5 text-[#F0A132]" />
-                    <div>
-                      <div className="text-[10px] text-[#AAB2C0] uppercase">
-                        Optical Support Email
-                      </div>
-                      <div className="mt-0.5 text-sm font-semibold text-[#EAF0FA]">
-                        orders@drishx.com
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Status footer */}
-              <div className="inline-flex items-center gap-2 rounded-lg border border-[#F0A132]/30 bg-[#F0A132]/[0.07] p-3 font-mono text-xs text-[#F0A132]">
-                <span className="h-2 w-2 rounded-full bg-[#F0A132]" />
-                <span>Dispensary desk active for same-day cutoffs</span>
+                <a
+                  className="group flex items-start gap-4 transition-colors"
+                  href="https://wa.me/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
+                    <MessageCircle className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <span className="block text-sm font-medium text-[#AAB2C0]">WhatsApp</span>
+                    <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
+                      Chat with the desk
+                    </span>
+                  </span>
+                </a>
               </div>
             </div>
+          </div>
 
-            {/* Right Column: Inquiry Form */}
-            <div className="flex flex-col justify-between lg:col-span-7">
-              <form className="space-y-4" onSubmit={handleSubmit}>
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {/* Card 2: Simple form */}
+          <div className="rounded-3xl border border-white/8 bg-[#0F1620] p-8 sm:p-10 lg:col-span-7">
+            <h3 className="font-heading mb-2 text-2xl font-normal text-[#EAF0FA]">
+              Send a message
+            </h3>
+            <p className="mb-8 text-sm text-[#AAB2C0]">
+              A few details are enough. We&apos;ll follow up by email.
+            </p>
+
+            {submitted ? (
+              <div className="flex min-h-64 flex-col items-start justify-center">
+                <p className="text-lg font-semibold text-[#EAF0FA]">Message sent.</p>
+                <p className="mt-2 max-w-sm text-sm leading-relaxed text-[#AAB2C0]">
+                  Thanks. We&apos;ll get back to you shortly at the email you provided.
+                </p>
+                <button
+                  className="mt-6 text-sm font-medium text-[#F0A132] transition-colors hover:text-[#E8941F]"
+                  type="button"
+                  onClick={() => {
+                    setSubmitted(false)
+                    setFormData({ name: "", email: "", shopName: "", message: "" })
+                  }}
+                >
+                  Send another
+                </button>
+              </div>
+            ) : (
+              <form className="space-y-5" onSubmit={handleSubmit}>
+                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
-                    <label className="mb-1.5 block font-mono text-xs text-[#AAB2C0] uppercase">
-                      Optical Shop / Store Name
+                    <label
+                      className="mb-2 block text-sm font-medium text-[#EAF0FA]"
+                      htmlFor="contact-name"
+                    >
+                      Name
                     </label>
                     <input
-                      className="w-full rounded-lg border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
-                      placeholder="e.g. VisionCraft Optics #02"
+                      className="w-full rounded-xl border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
+                      id="contact-name"
+                      name="name"
+                      placeholder="Your name"
                       required
                       type="text"
-                      value={formData.shopName}
-                      onChange={(e) => setFormData({ ...formData, shopName: e.target.value })}
+                      value={formData.name}
+                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     />
                   </div>
                   <div>
-                    <label className="mb-1.5 block font-mono text-xs text-[#AAB2C0] uppercase">
-                      Contact Person &amp; Phone
+                    <label
+                      className="mb-2 block text-sm font-medium text-[#EAF0FA]"
+                      htmlFor="contact-email"
+                    >
+                      Email
                     </label>
                     <input
-                      className="w-full rounded-lg border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
-                      placeholder="e.g. David Lin (+1 555-0192)"
+                      className="w-full rounded-xl border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
+                      id="contact-email"
+                      name="email"
+                      placeholder="you@shop.com"
                       required
-                      type="text"
-                      value={formData.contactPerson}
-                      onChange={(e) => setFormData({ ...formData, contactPerson: e.target.value })}
+                      type="email"
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     />
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div>
-                    <label className="mb-1.5 block font-mono text-xs text-[#AAB2C0] uppercase">
-                      City / State
-                    </label>
-                    <input
-                      className="w-full rounded-lg border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
-                      placeholder="e.g. Chicago, IL"
-                      required
-                      type="text"
-                      value={formData.city}
-                      onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                    />
-                  </div>
-                  <div>
-                    <label className="mb-1.5 block font-mono text-xs text-[#AAB2C0] uppercase">
-                      Estimated Monthly Pairs Volume
-                    </label>
-                    <input
-                      className="w-full rounded-lg border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
-                      placeholder="e.g. 150 – 300 Pairs / month"
-                      required
-                      type="text"
-                      value={formData.volume}
-                      onChange={(e) => setFormData({ ...formData, volume: e.target.value })}
-                    />
-                  </div>
+                <div>
+                  <label
+                    className="mb-2 block text-sm font-medium text-[#EAF0FA]"
+                    htmlFor="contact-shop"
+                  >
+                    Shop name <span className="font-normal text-[#AAB2C0]">(optional)</span>
+                  </label>
+                  <input
+                    className="w-full rounded-xl border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
+                    id="contact-shop"
+                    name="shopName"
+                    placeholder="e.g. VisionCraft Optics"
+                    type="text"
+                    value={formData.shopName}
+                    onChange={(e) => setFormData({ ...formData, shopName: e.target.value })}
+                  />
+                </div>
+
+                <div>
+                  <label
+                    className="mb-2 block text-sm font-medium text-[#EAF0FA]"
+                    htmlFor="contact-message"
+                  >
+                    Message
+                  </label>
+                  <textarea
+                    className="min-h-32 w-full resize-y rounded-xl border border-white/10 bg-[#0B0F14] px-4 py-3 text-sm text-[#EAF0FA] placeholder:text-[#AAB2C0]/40 outline-none transition-colors focus:border-[#F0A132]"
+                    id="contact-message"
+                    name="message"
+                    placeholder="How can we help?"
+                    required
+                    rows={5}
+                    value={formData.message}
+                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                  />
                 </div>
 
                 <button
-                  className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#F0A132] py-4 text-sm font-bold tracking-wide text-[#0B0F14] shadow-[0_4px_20px_rgba(240,161,50,0.25)] transition-all hover:bg-[#E8941F]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F0A132] py-3.5 text-sm font-semibold text-[#0B0F14] transition-all hover:bg-[#E8941F] sm:w-auto sm:px-8"
                   type="submit"
                 >
                   <Send className="h-4 w-4" />
-                  <span>Request Catalog &amp; Price List</span>
+                  Send message
                 </button>
-
-                <p className="mt-2 text-center font-mono text-[11px] text-[#AAB2C0]/70">
-                  Verified wholesale optical accounts only · Zero minimum commitments
-                </p>
               </form>
-            </div>
+            )}
           </div>
         </div>
       </div>

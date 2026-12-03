@@ -93,14 +93,14 @@ export function DualScreensSection() {
                   <span className="rounded-full border border-white/10 bg-white/4 px-4 py-1.5 font-mono text-xs text-[#AAB2C0]">
                     Account: Wholesaler Pro
                   </span>
-                  <span className="rounded-full border border-[#F0A132]/40 bg-[#F0A132]/15 px-4 py-1.5 font-mono text-xs font-semibold text-[#F0A132]">
+                  <span className="cursor-pointer rounded-full border border-[#F0A132]/40 bg-[#F0A132]/15 px-4 py-1.5 font-mono text-xs font-semibold text-[#F0A132] transition-all hover:border-[#F0A132]/70 hover:bg-[#F0A132]/25">
                     Quick Order +
                   </span>
                 </div>
               </div>
 
               {/* Search Bar */}
-              <div className="flex items-center gap-3 rounded-2xl border border-white/8 bg-[#0F1620] px-4 py-3 text-sm text-[#AAB2C0]/80">
+              <div className="flex cursor-pointer items-center gap-3 rounded-2xl border border-white/8 bg-[#0F1620] px-4 py-3 text-sm text-[#AAB2C0]/80 transition-all hover:border-[#F0A132]/40 hover:bg-[#151D2A]">
                 <Search className="h-4 w-4 text-[#F0A132]" />
                 <span>Search power ranges, coatings, or index (e.g. -2.50 SPH 1.67 BlueCut)...</span>
               </div>
@@ -126,7 +126,7 @@ export function DualScreensSection() {
                     return (
                       <div
                         key={cat.id}
-                        className="flex flex-col items-center justify-center gap-2.5 rounded-2xl border border-white/7 bg-[#0F1620] p-4 text-center transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]"
+                        className="flex cursor-pointer flex-col items-center justify-center gap-2.5 rounded-2xl border border-white/7 bg-[#0F1620] p-4 text-center transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]"
                       >
                         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F0A132]/10 text-[#F0A132]">
                           <Icon className="h-5 w-5" />
@@ -146,7 +146,9 @@ export function DualScreensSection() {
                   <span className="text-xs font-bold tracking-wider text-[#EAF0FA] uppercase">
                     At a Glance
                   </span>
-                  <span className="text-xs font-semibold text-[#F0A132]">View All Orders →</span>
+                  <span className="cursor-pointer text-xs font-semibold text-[#F0A132] transition-colors hover:text-[#E8941F]">
+                    View All Orders →
+                  </span>
                 </div>
                 <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-4 sm:gap-4">
                   {[
@@ -159,7 +161,7 @@ export function DualScreensSection() {
                     return (
                       <div
                         key={stat.label}
-                        className="flex flex-col gap-2.5 rounded-2xl border border-white/7 bg-[#0F1620] p-4.5 shadow-sm"
+                        className="flex cursor-pointer flex-col gap-2.5 rounded-2xl border border-white/7 bg-[#0F1620] p-4.5 shadow-sm transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]"
                       >
                         <div className="flex items-center justify-between">
                           <span
@@ -198,7 +200,7 @@ export function DualScreensSection() {
                       return (
                         <div
                           key={act.label}
-                          className="flex items-center gap-2.5 rounded-xl border border-white/6 bg-[#0B0F14] p-2.5 text-left text-xs transition-colors hover:border-[#F0A132]/40"
+                          className="flex cursor-pointer items-center gap-2.5 rounded-xl border border-white/6 bg-[#0B0F14] p-2.5 text-left text-xs transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]"
                         >
                           <Icon className="h-3.5 w-3.5 text-[#F0A132]" />
                           <span className="font-semibold text-[#EAF0FA]">{act.label}</span>
@@ -209,7 +211,7 @@ export function DualScreensSection() {
                 </div>
 
                 {/* Live Order Status Strip */}
-                <div className="flex flex-col justify-between rounded-2xl border border-white/6 bg-[#0F1620] p-4">
+                <div className="flex cursor-pointer flex-col justify-between rounded-2xl border border-white/6 bg-[#0F1620] p-4 transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-[#EAF0FA] uppercase tracking-wider">
                       Active Lab Surfacing
@@ -227,7 +229,7 @@ export function DualScreensSection() {
                   </div>
                   <div className="flex items-center justify-between text-[11px] text-[#AAB2C0]">
                     <span>Expected Dispatch: Today, 5:30 PM</span>
-                    <span className="text-[#F0A132] flex items-center gap-1 cursor-pointer">
+                    <span className="flex items-center gap-1 text-[#F0A132] transition-colors hover:text-[#E8941F]">
                       Track Batch <ArrowRight className="h-3 w-3" />
                     </span>
                   </div>
@@ -284,20 +286,20 @@ export function DualScreensSection() {
                     <span className="text-[#F0A132]">STOCK BLANKS</span>
                   </div>
                   <div className="grid grid-cols-3 gap-2 text-center font-mono text-xs">
-                    <div className="rounded-lg border border-[#F0A132]/30 bg-[#141A24] py-2.5 font-semibold text-[#F0A132]">
+                    <div className="cursor-pointer rounded-lg border border-[#F0A132]/30 bg-[#141A24] py-2.5 font-semibold text-[#F0A132] transition-all hover:border-[#F0A132]/60 hover:bg-[#151D2A]">
                       -2.25 D
                     </div>
-                    <div className="rounded-lg border border-white/6 bg-[#141A24] py-2.5 font-semibold text-[#EAF0FA]">
+                    <div className="cursor-pointer rounded-lg border border-white/6 bg-[#141A24] py-2.5 font-semibold text-[#EAF0FA] transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                       90° AXIS
                     </div>
-                    <button className="rounded-lg bg-[#F0A132] py-2.5 font-bold text-[#0B0F14] transition-colors hover:bg-[#E8941F]">
+                    <button className="cursor-pointer rounded-lg bg-[#F0A132] py-2.5 font-bold text-[#0B0F14] transition-colors hover:bg-[#E8941F]">
                       + Add
                     </button>
                   </div>
                 </div>
 
                 {/* Live Dispatch Courier Progress Pill */}
-                <div className="rounded-2xl border border-[#F0A132]/30 bg-[#0F1620] p-4">
+                <div className="cursor-pointer rounded-2xl border border-[#F0A132]/30 bg-[#0F1620] p-4 transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                   <div className="mb-2 flex items-center justify-between">
                     <span className="flex items-center gap-2 text-xs font-semibold text-[#EAF0FA]">
                       <span className="h-2 w-2 animate-ping rounded-full bg-[#F0A132]" />
@@ -314,7 +316,7 @@ export function DualScreensSection() {
                 </div>
 
                 {/* Recent Invoices Quick Card */}
-                <div className="flex items-center justify-between rounded-xl border border-white/6 bg-[#0F1620] p-4 text-xs">
+                <div className="flex cursor-pointer items-center justify-between rounded-xl border border-white/6 bg-[#0F1620] p-4 text-xs transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                   <div className="flex items-center gap-2.5">
                     <Receipt className="h-4.5 w-4.5 text-[#F0A132]" />
                     <div>
@@ -328,7 +330,7 @@ export function DualScreensSection() {
                 </div>
 
                 {/* Customer Rewards / Status Chip */}
-                <div className="flex items-center justify-between rounded-xl border border-white/6 bg-[#0F1620] px-4 py-3 text-xs">
+                <div className="flex cursor-pointer items-center justify-between rounded-xl border border-white/6 bg-[#0F1620] px-4 py-3 text-xs transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                   <div className="flex items-center gap-2">
                     <Sparkles className="h-3.5 w-3.5 text-[#F0A132]" />
                     <span className="text-[11px] text-[#AAB2C0]">Wholesale Tier: Level 3 (Gold)</span>
@@ -337,7 +339,7 @@ export function DualScreensSection() {
                 </div>
 
                 {/* Urgent Lens Request / Notification Banner */}
-                <div className="flex items-center justify-between rounded-xl border border-white/6 bg-[#0B0F14] p-3.5 text-xs">
+                <div className="flex cursor-pointer items-center justify-between rounded-xl border border-white/6 bg-[#0B0F14] p-3.5 text-xs transition-all hover:border-[#F0A132]/50 hover:bg-[#151D2A]">
                   <div className="flex items-center gap-2.5">
                     <Clock className="h-4 w-4 text-[#F0A132]" />
                     <div>
@@ -350,26 +352,26 @@ export function DualScreensSection() {
 
               {/* Native Mobile Bottom Navigation Bar */}
               <div className="flex items-center justify-around border-t border-white/8 bg-[#0A0E15] py-3.5">
-                <div className="flex flex-col items-center text-[#F0A132]">
+                <div className="flex cursor-pointer flex-col items-center text-[#F0A132] transition-opacity hover:opacity-80">
                   <Home className="h-4.5 w-4.5" />
                   <span className="text-[9px] font-semibold">Home</span>
                 </div>
-                <div className="flex flex-col items-center text-[#AAB2C0]">
+                <div className="flex cursor-pointer flex-col items-center text-[#AAB2C0] transition-colors hover:text-[#F0A132]">
                   <ShoppingBag className="h-4.5 w-4.5" />
                   <span className="text-[9px]">Shop</span>
                 </div>
-                <div className="flex flex-col items-center text-[#AAB2C0]">
+                <div className="flex cursor-pointer flex-col items-center text-[#AAB2C0] transition-colors hover:text-[#F0A132]">
                   <Receipt className="h-4.5 w-4.5" />
                   <span className="text-[9px]">Orders</span>
                 </div>
-                <div className="relative flex flex-col items-center text-[#AAB2C0]">
+                <div className="relative flex cursor-pointer flex-col items-center text-[#AAB2C0] transition-colors hover:text-[#F0A132]">
                   <ShoppingCart className="h-4.5 w-4.5" />
                   <span className="absolute -top-1 right-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#F0A132] text-[8px] font-bold text-[#0B0F14]">
                     3
                   </span>
                   <span className="text-[9px]">Cart</span>
                 </div>
-                <div className="flex flex-col items-center text-[#AAB2C0]">
+                <div className="flex cursor-pointer flex-col items-center text-[#AAB2C0] transition-colors hover:text-[#F0A132]">
                   <User className="h-4.5 w-4.5" />
                   <span className="text-[9px]">Profile</span>
                 </div>

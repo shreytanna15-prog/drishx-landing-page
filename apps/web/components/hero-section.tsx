@@ -1,5 +1,5 @@
 import * as React from "react"
-import { Download, ExternalLink, ShieldCheck } from "lucide-react"
+import { Download, ExternalLink } from "lucide-react"
 
 export function HeroSection() {
   return (
@@ -11,11 +11,6 @@ export function HeroSection() {
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
         {/* Left (~55%): Hero Pitch */}
         <div className="z-10 flex flex-col items-start lg:col-span-7">
-          <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#F0A132]/30 bg-[#0F1620] px-3.5 py-1 font-mono text-xs tracking-wider text-[#F0A132] uppercase">
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F0A132]" />
-            B2B OPTICAL WHOLESALE
-          </div>
-
           <h1 className="font-heading mb-6 text-4xl font-normal tracking-[-0.02em] text-[#EAF0FA] sm:text-5xl lg:text-[62px] lg:leading-[1.1]">
             Wholesale Optical Lenses. Ordered in Seconds, Delivered to Your Counter.
           </h1>
@@ -26,7 +21,7 @@ export function HeroSection() {
           </p>
 
           {/* CTA Group */}
-          <div className="mb-8 flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             <a
               className="inline-flex items-center gap-2.5 rounded-lg bg-[#F0A132] px-6 py-3.5 text-sm font-semibold text-[#0B0F14] shadow-[0_4px_20px_rgba(240,161,50,0.25)] transition-all hover:bg-[#E8941F] sm:text-base"
               href="#dock"
@@ -41,12 +36,6 @@ export function HeroSection() {
               <ExternalLink className="h-4 w-4 text-[#F0A132]" />
               Open Web Portal
             </a>
-          </div>
-
-          {/* Reassurance Note */}
-          <div className="flex items-center gap-2 font-mono text-xs text-[#AAB2C0]/80">
-            <ShieldCheck className="h-4 w-4 text-[#F0A132]" />
-            <span>Built exclusively for optical retailers &amp; eye care shops · Instant shop counter setup</span>
           </div>
         </div>
 

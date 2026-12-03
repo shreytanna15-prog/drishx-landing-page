@@ -64,7 +64,7 @@ const CATEGORIES: LensCategory[] = [
     tag: "1.67 / 1.74 Hi-Index",
     title: "Custom Lab RX",
     subtitle: "Precision Edge Surfacing · High astigmatism & prism cut",
-    powerRange: "High CYL up to -6.00 | Custom Prism 0.5–6Δ",
+    powerRange: "High CYL up to -6.00 | Custom Prism 0.5-6Δ",
     indexOptions: "1.67 MR-7, 1.74 Ultra-Thin, Polycarbonate",
     dispatchSpeed: "Specialist Rx Lab (< 36 Hrs)",
     coating: "Multi-layer Anti-Reflective + Diamond Hydrophobic",

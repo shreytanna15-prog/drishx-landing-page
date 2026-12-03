@@ -4,6 +4,7 @@ import { CatalogSection } from "@/components/catalog-section"
 import { TransitSection } from "@/components/transit-section"
 import { DualScreensSection } from "@/components/dual-screens-section"
 import { AppDownloadSection } from "@/components/app-download-section"
+import { FaqSection } from "@/components/faq-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
 
@@ -17,6 +18,7 @@ export default function Page() {
         <TransitSection />
         <DualScreensSection />
         <AppDownloadSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <Footer />

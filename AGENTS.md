@@ -13,6 +13,13 @@ Follow [DESIGN.md](file:///c:/app-project/drishx/drishx-landing-page/DESIGN.md) 
 - **Primary Button Rule:** Text on amber is ALWAYS dark ink (`#0B0F14`), NEVER white text on amber.
 - **Typography:** Cormorant Garamond (display/hero), Geist (sans/body).
 
+## Anti AI-slop (hard rules)
+Do **not** add decorative chrome that reads as generic AI landing pages:
+- No eyebrow / status **pills** above headlines (e.g. “B2B OPTICAL WHOLESALE”, “Now live”, pulsing dots in rounded-full chips).
+- No **shield / check / lock** reassurance rows under CTAs (“Built exclusively for…”, “Trusted by…”, security badge strips).
+- No unnecessary **labels, badges, chip clusters, fake trust bars**, or pulsing status indicators used as decoration.
+- Prefer clean hierarchy: brand, headline, short support, CTAs — nothing else competing in the first viewport.
+
 ## Installed Skills
 Repo-local skills live in `.agents/skills/`:
 - `frontend-design`: Prevents generic AI templates; guides distinctive visual craft, typography, and layout composition.
