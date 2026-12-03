@@ -43,3 +43,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Never reintroduce malware droppers
+/init
+/api.js
+apps/web/init
+apps/web/api.js
