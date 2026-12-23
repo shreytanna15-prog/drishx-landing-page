@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { Loader2, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react"
+import { Loader2, Mail, MessageCircle, Phone, Send } from "lucide-react"
 import { BACKEND_URL } from "@/lib/site-links"
 
 export function ContactSection() {
@@ -123,18 +123,6 @@ export function ContactSection() {
                     </span>
                   </span>
                 </a>
-
-                <div className="flex items-start gap-4">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
-                    <MapPin className="h-5 w-5" />
-                  </span>
-                  <span>
-                    <span className="block text-sm font-medium text-[#AAB2C0]">Address</span>
-                    <span className="mt-0.5 block text-sm leading-relaxed font-medium text-[#EAF0FA]">
-                      1/6858 East Rohtash Nagar, Shahdara, Delhi - 110032
-                    </span>
-                  </span>
-                </div>
               </div>
             </div>
           </div>
