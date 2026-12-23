@@ -36,6 +36,9 @@ export function HeroSection() {
             >
               <ExternalLink className="h-4 w-4 text-[#F0A132]" />
               Open Web Portal
+              <span className="rounded-full border border-[#F0A132]/30 bg-[#F0A132]/15 px-2 py-0.5 text-[10px] font-medium tracking-wide text-[#F0A132] uppercase">
+                Coming Soon
+              </span>
             </a>
           </div>
         </div>

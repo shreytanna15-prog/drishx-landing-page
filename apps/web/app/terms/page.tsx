@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   title: "Terms & Conditions | DrishX",
   description:
     "Terms and conditions governing B2B wholesale optical-lens accounts, ordering, pricing, fulfillment, returns, and liability on DrishX.",
+  alternates: {
+    canonical: "/terms",
+  },
+  openGraph: {
+    title: "Terms & Conditions | DrishX",
+    description:
+      "Terms and conditions governing B2B wholesale optical-lens accounts, ordering, pricing, fulfillment, returns, and liability on DrishX.",
+    url: "https://www.drishx.com/terms",
+    type: "website",
+  },
 }
 
 const SECTIONS: LegalSection[] = [
@@ -12,7 +22,7 @@ const SECTIONS: LegalSection[] = [
     id: "agreement",
     title: "1. Agreement to terms",
     paragraphs: [
-      'These Terms & Conditions ("Terms") govern access to and use of the DrishX website (https://drishx.com), mobile application, ordering portals, and related B2B optical wholesale services (together, the "Services") operated by [Proprietor Full Legal Name], a sole proprietor carrying on business under the trade name DrishX ("DrishX", "we", "us", or "our").',
+      'These Terms & Conditions ("Terms") govern access to and use of the DrishX website (https://drishx.com), mobile application, ordering portals, and related B2B optical wholesale services (together, the "Services") operated by Manisha Gupta, a sole proprietor carrying on business under the trade name DrishX ("DrishX", "we", "us", or "our").',
       "By creating an account, accessing the Services, or placing an order, you accept these Terms on behalf of the optical business you represent and confirm that you are authorised to bind that business.",
     ],
   },
@@ -100,10 +110,11 @@ const SECTIONS: LegalSection[] = [
       "For questions, billing inquiries, or grievances regarding these Terms:",
     ],
     bullets: [
-      "Service provider: [Proprietor Full Legal Name], sole proprietor trading as DrishX",
-      "Contact email: contact@drishx.com",
+      "Service provider: Manisha Gupta, sole proprietor trading as DrishX",
+      "Grievance / Contact person: Naman Gupta, Co-Founder",
+      "Contact email: naman@drishx.com",
       "Telephone: +91 8130203859",
-      "Address: 16858 East Rohtash Nagar, Shahdara, [City, State, PIN Code], India",
+      "Address: 1/6858 East Rohtash Nagar, Shahdara, Delhi - 110032, India",
     ],
   },
 ]

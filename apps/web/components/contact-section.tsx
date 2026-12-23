@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { Loader2, Mail, MessageCircle, Phone, Send } from "lucide-react"
+import { Loader2, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react"
 import { BACKEND_URL } from "@/lib/site-links"
 
 export function ContactSection() {
@@ -76,7 +76,7 @@ export function ContactSection() {
               <div className="space-y-6">
                 <a
                   className="group flex items-start gap-4 transition-colors"
-                  href="mailto:contact@drishx.com"
+                  href="mailto:naman@drishx.com"
                 >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
                     <Mail className="h-5 w-5" />
@@ -84,14 +84,14 @@ export function ContactSection() {
                   <span>
                     <span className="block text-sm font-medium text-[#AAB2C0]">Email</span>
                     <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
-                      contact@drishx.com
+                      naman@drishx.com
                     </span>
                   </span>
                 </a>
 
                 <a
                   className="group flex items-start gap-4 transition-colors"
-                  href="tel:+18004923747"
+                  href="tel:+918130203859"
                 >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
                     <Phone className="h-5 w-5" />
@@ -99,7 +99,7 @@ export function ContactSection() {
                   <span>
                     <span className="block text-sm font-medium text-[#AAB2C0]">Phone</span>
                     <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
-                      +1 (800) 492-DRISHX
+                      +91 8130203859
                     </span>
                     <span className="mt-1 block text-xs text-[#AAB2C0]">
                       Mon-Sat, 9:00 AM - 9:00 PM
@@ -109,7 +109,7 @@ export function ContactSection() {
 
                 <a
                   className="group flex items-start gap-4 transition-colors"
-                  href="https://wa.me/"
+                  href="https://wa.me/918130203859?text=Hi%2C%20I%20am%20coming%20from%20DrishX%20product%20%2F%20DrishX%20services."
                   rel="noopener noreferrer"
                   target="_blank"
                 >
@@ -123,6 +123,18 @@ export function ContactSection() {
                     </span>
                   </span>
                 </a>
+
+                <div className="flex items-start gap-4">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
+                    <MapPin className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <span className="block text-sm font-medium text-[#AAB2C0]">Address</span>
+                    <span className="mt-0.5 block text-sm leading-relaxed font-medium text-[#EAF0FA]">
+                      1/6858 East Rohtash Nagar, Shahdara, Delhi - 110032
+                    </span>
+                  </span>
+                </div>
               </div>
             </div>
           </div>

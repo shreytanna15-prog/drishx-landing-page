@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   title: "Privacy Policy | DrishX",
   description:
     "How DrishX collects, uses, retains, and protects personal and business data across the DrishX mobile app, website, and B2B optical wholesale services.",
+  alternates: {
+    canonical: "/privacy",
+  },
+  openGraph: {
+    title: "Privacy Policy | DrishX",
+    description:
+      "How DrishX collects, uses, retains, and protects personal and business data across the DrishX mobile app, website, and B2B optical wholesale services.",
+    url: "https://www.drishx.com/privacy",
+    type: "website",
+  },
 }
 
 const SECTIONS: LegalSection[] = [
@@ -12,7 +22,7 @@ const SECTIONS: LegalSection[] = [
     id: "introduction",
     title: "1. Introduction",
     paragraphs: [
-      'This Privacy Policy explains how [Proprietor Full Legal Name], a sole proprietor carrying on business under the trade name DrishX ("DrishX", "we", "us", or "our"), handles personal data when you use the DrishX mobile application, website at https://drishx.com, ordering portals, customer support channels, and related services (together, the "Services").',
+      'This Privacy Policy explains how Manisha Gupta, a sole proprietor carrying on business under the trade name DrishX ("DrishX", "we", "us", or "our"), handles personal data when you use the DrishX mobile application, website at https://drishx.com, ordering portals, customer support channels, and related services (together, the "Services").',
       "DrishX provides business-to-business (B2B) wholesale optical-lens services for optical shops and authorised trade buyers. This Policy applies to business owners, employees, authorised users, business contacts, and individuals whose personal data may appear in order, return, or prescription specifications submitted by a customer.",
     ],
   },
@@ -99,7 +109,7 @@ const SECTIONS: LegalSection[] = [
     title: "9. Your rights and account deletion",
     paragraphs: [
       "Subject to applicable Indian law, individuals have the right to request information about personal data processed, request correction or completion of inaccurate data, request erasure where permitted, withdraw consent, raise a grievance, and nominate another person to exercise rights in specified circumstances.",
-      "You can request account deletion from within the DrishX mobile app or by submitting a request at https://drishx.com/account-deletion (or emailing contact@drishx.com). We may verify your identity before acting on a request and will explain any records that must be retained for statutory tax or legal reasons.",
+      "You can request account deletion from within the DrishX mobile app or by submitting a request at https://drishx.com/account-deletion (or emailing naman@drishx.com). We may verify your identity before acting on a request and will explain any records that must be retained for statutory tax or legal reasons.",
     ],
   },
   {
@@ -124,11 +134,11 @@ const SECTIONS: LegalSection[] = [
       "For privacy requests or grievances, please contact our Grievance Officer:",
     ],
     bullets: [
-      "Service provider: [Proprietor Full Legal Name], sole proprietor trading as DrishX",
-      "Grievance contact: [Insert Name and Designation]",
-      "Privacy email: contact@drishx.com",
+      "Service provider: Manisha Gupta, sole proprietor trading as DrishX",
+      "Grievance contact: Naman Gupta, Co-Founder",
+      "Privacy email: naman@drishx.com",
       "Telephone: +91 8130203859",
-      "Address: 16858 East Rohtash Nagar, Shahdara, [City, State, PIN Code], India",
+      "Address: 1/6858 East Rohtash Nagar, Shahdara, Delhi - 110032, India",
     ],
   },
 ]
