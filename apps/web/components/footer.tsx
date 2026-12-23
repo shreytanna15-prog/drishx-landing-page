@@ -22,9 +22,9 @@ export function Footer() {
         <div className="flex flex-col gap-3 sm:items-end">
           <a
             className="text-sm text-[#EAF0FA] transition-colors hover:text-[#F0A132]"
-            href="mailto:orders@drishx.com"
+            href="mailto:contact@drishx.com"
           >
-            orders@drishx.com
+            contact@drishx.com
           </a>
           <div className="flex flex-wrap gap-5 text-xs text-[#AAB2C0]">
             <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy">

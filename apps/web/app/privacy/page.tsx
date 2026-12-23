@@ -99,7 +99,7 @@ const SECTIONS: LegalSection[] = [
     title: "9. Your rights and account deletion",
     paragraphs: [
       "Subject to applicable Indian law, individuals have the right to request information about personal data processed, request correction or completion of inaccurate data, request erasure where permitted, withdraw consent, raise a grievance, and nominate another person to exercise rights in specified circumstances.",
-      "You can request account deletion from within the DrishX mobile app or by submitting a request at https://drishx.com/account-deletion (or emailing [Insert Monitored Privacy Email]). We may verify your identity before acting on a request and will explain any records that must be retained for statutory tax or legal reasons.",
+      "You can request account deletion from within the DrishX mobile app or by submitting a request at https://drishx.com/account-deletion (or emailing contact@drishx.com). We may verify your identity before acting on a request and will explain any records that must be retained for statutory tax or legal reasons.",
     ],
   },
   {
@@ -126,7 +126,7 @@ const SECTIONS: LegalSection[] = [
     bullets: [
       "Service provider: [Proprietor Full Legal Name], sole proprietor trading as DrishX",
       "Grievance contact: [Insert Name and Designation]",
-      "Privacy email: [Insert Monitored Privacy Email]",
+      "Privacy email: contact@drishx.com",
       "Telephone: +91 8130203859",
       "Address: 16858 East Rohtash Nagar, Shahdara, [City, State, PIN Code], India",
     ],

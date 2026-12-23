@@ -101,7 +101,7 @@ const SECTIONS: LegalSection[] = [
     ],
     bullets: [
       "Service provider: [Proprietor Full Legal Name], sole proprietor trading as DrishX",
-      "Contact email: [Insert Monitored Contact Email]",
+      "Contact email: contact@drishx.com",
       "Telephone: +91 8130203859",
       "Address: 16858 East Rohtash Nagar, Shahdara, [City, State, PIN Code], India",
     ],

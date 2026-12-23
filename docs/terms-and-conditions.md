@@ -13,7 +13,7 @@
 | **Service provider** | `[Proprietor Full Legal Name]`, sole proprietor carrying on business under the trade name **DrishX** |
 | **Website** | https://drishx.com |
 | **Address** | 16858 East Rohtash Nagar, Shahdara, `[City, State, PIN Code]`, India |
-| **Contact email** | `[Insert Monitored Contact Email]` |
+| **Contact email** | contact@drishx.com |
 | **Telephone** | `+91 8130203859` |
 | **Last updated** | 23 December 2026 |
 | **Effective date** | `[Insert Publication Date]` |
@@ -101,6 +101,6 @@ We may update these Terms from time to time to reflect operational, commercial, 
 
 For questions, billing inquiries, or grievances regarding these Terms:
 - **Service provider:** `[Proprietor Full Legal Name]`, sole proprietor trading as DrishX
-- **Email:** `[Insert Monitored Contact Email]`
+- **Email:** contact@drishx.com
 - **Telephone:** `+91 8130203859`
 - **Address:** 16858 East Rohtash Nagar, Shahdara, `[City, State, PIN Code]`, India

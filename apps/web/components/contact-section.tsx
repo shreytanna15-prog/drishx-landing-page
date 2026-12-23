@@ -1,7 +1,8 @@
 "use client"
 
 import * as React from "react"
-import { Mail, MessageCircle, Phone, Send } from "lucide-react"
+import { Loader2, Mail, MessageCircle, Phone, Send } from "lucide-react"
+import { BACKEND_URL } from "@/lib/site-links"
 
 export function ContactSection() {
   const [formData, setFormData] = React.useState({
@@ -9,12 +10,36 @@ export function ContactSection() {
     email: "",
     shopName: "",
     message: "",
+    website: "",
   })
+  const [submitting, setSubmitting] = React.useState(false)
+  const [error, setError] = React.useState<string | null>(null)
   const [submitted, setSubmitted] = React.useState(false)
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    setSubmitted(true)
+    if (submitting) return
+    setSubmitting(true)
+    setError(null)
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/contact`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...formData, source: "DrishX Wholesale Landing Page" }),
+      })
+      const result = (await response.json().catch(() => null)) as
+        | { ok?: boolean; error?: string }
+        | null
+      if (!response.ok) {
+        setError(result?.error || "Unable to send your message right now. Please try again.")
+        return
+      }
+      setSubmitted(true)
+    } catch {
+      setError("Network error while sending your message. Please try again.")
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   return (
@@ -51,7 +76,7 @@ export function ContactSection() {
               <div className="space-y-6">
                 <a
                   className="group flex items-start gap-4 transition-colors"
-                  href="mailto:orders@drishx.com"
+                  href="mailto:contact@drishx.com"
                 >
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#F0A132]/35 bg-[#0B0F14] text-[#F0A132]">
                     <Mail className="h-5 w-5" />
@@ -59,7 +84,7 @@ export function ContactSection() {
                   <span>
                     <span className="block text-sm font-medium text-[#AAB2C0]">Email</span>
                     <span className="mt-0.5 block text-base font-semibold text-[#EAF0FA] group-hover:text-[#F0A132]">
-                      orders@drishx.com
+                      contact@drishx.com
                     </span>
                   </span>
                 </a>
@@ -122,7 +147,14 @@ export function ContactSection() {
                   type="button"
                   onClick={() => {
                     setSubmitted(false)
-                    setFormData({ name: "", email: "", shopName: "", message: "" })
+                    setError(null)
+                    setFormData({
+                      name: "",
+                      email: "",
+                      shopName: "",
+                      message: "",
+                      website: "",
+                    })
                   }}
                 >
                   Send another
@@ -130,6 +162,16 @@ export function ContactSection() {
               </div>
             ) : (
               <form className="space-y-5" onSubmit={handleSubmit}>
+                <input
+                  aria-hidden="true"
+                  autoComplete="off"
+                  className="hidden"
+                  name="website"
+                  tabIndex={-1}
+                  type="text"
+                  value={formData.website}
+                  onChange={(e) => setFormData({ ...formData, website: e.target.value })}
+                />
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label
@@ -206,12 +248,31 @@ export function ContactSection() {
                   />
                 </div>
 
+                {error ? (
+                  <p
+                    role="alert"
+                    className="rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-200"
+                  >
+                    {error}
+                  </p>
+                ) : null}
+
                 <button
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F0A132] py-3.5 text-sm font-semibold text-[#0B0F14] transition-all hover:bg-[#E8941F] sm:w-auto sm:px-8"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#F0A132] py-3.5 text-sm font-semibold text-[#0B0F14] transition-all hover:bg-[#E8941F] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:px-8"
+                  disabled={submitting}
                   type="submit"
                 >
-                  <Send className="h-4 w-4" />
-                  Send message
+                  {submitting ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      Sending...
+                    </>
+                  ) : (
+                    <>
+                      <Send className="h-4 w-4" />
+                      Send message
+                    </>
+                  )}
                 </button>
               </form>
             )}

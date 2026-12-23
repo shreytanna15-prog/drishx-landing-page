@@ -13,7 +13,7 @@
 | **Service provider** | `[PROPRIETOR FULL LEGAL NAME]`, sole proprietor carrying on business under the trade name **DrishX** |
 | **Website** | https://drishx.com |
 | **Address supplied** | 16858 EAST ROHTASH NAGAR, SHAHDARA, `[CITY / STATE / PIN CODE TO CONFIRM]`, India |
-| **Privacy email** | `[INSERT MONITORED PRIVACY EMAIL]` |
+| **Privacy email** | contact@drishx.com |
 | **Grievance contact** | `[INSERT NAME, DESIGNATION AND CONTACT DETAILS]` |
 | **Last updated** | 1 December 2026 |
 | **Effective date** | `[INSERT PUBLICATION DATE]` |
@@ -169,7 +169,7 @@ DrishX may update this Policy to reflect changes in the Services, data practices
 
 - **Service provider:** `[PROPRIETOR FULL LEGAL NAME]`, sole proprietor trading as DrishX.
 - **Website:** https://drishx.com
-- **Privacy email:** `[INSERT MONITORED PRIVACY EMAIL]`
+- **Privacy email:** contact@drishx.com
 - **Grievance contact/designation:** `[INSERT NAME AND DESIGNATION]`
 - **Telephone:** +91 8130203859 `[confirm number and public-use approval]`
 - **Address:** 16858 EAST ROHTASH NAGAR, SHAHDARA, `[CITY / STATE / PIN CODE TO CONFIRM]`, India
