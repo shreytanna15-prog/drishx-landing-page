@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/navbar"
 import { HeroSection } from "@/components/hero-section"
+import { ServicesSection } from "@/components/services-section"
 import { CatalogSection } from "@/components/catalog-section"
 import { TransitSection } from "@/components/transit-section"
 import { DualScreensSection } from "@/components/dual-screens-section"
@@ -14,6 +15,7 @@ export default function Page() {
       <Navbar />
       <main className="w-full pt-16">
         <HeroSection />
+        <ServicesSection />
         <CatalogSection />
         <TransitSection />
         <DualScreensSection />

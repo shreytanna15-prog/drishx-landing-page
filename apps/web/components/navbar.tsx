@@ -3,13 +3,15 @@
 import * as React from "react"
 import Link from "next/link"
 import Image from "next/image"
+import { ArrowUpRight } from "lucide-react"
+import { SAAS_SITE_URL } from "@/lib/site-links"
 
 export function Navbar() {
   return (
     <header className="fixed top-0 left-0 z-50 w-full border-b border-[#F0A132]/10 bg-[#0B0F14]/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-12">
         {/* Full Merged Brand Logo */}
-        <Link className="flex items-center transition-opacity hover:opacity-90" href="#">
+        <Link className="flex items-center transition-opacity hover:opacity-90" href="/">
           <Image
             src="/drishx-logo-full.png"
             alt="DrishX"
@@ -34,6 +36,15 @@ export function Navbar() {
           <Link className="transition-colors hover:text-[#EAF0FA]" href="/terms">
             Terms &amp; Conditions
           </Link>
+          <a
+            className="inline-flex items-center gap-1 text-[#F0A132] transition-colors hover:text-[#E8941F]"
+            href={SAAS_SITE_URL}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            White-Label SaaS
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
         </nav>
 
         {/* Right CTA */}

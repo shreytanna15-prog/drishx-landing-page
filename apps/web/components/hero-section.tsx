@@ -1,4 +1,5 @@
 import * as React from "react"
+import Image from "next/image"
 import { Download, ExternalLink } from "lucide-react"
 
 export function HeroSection() {
@@ -65,99 +66,23 @@ export function HeroSection() {
               <div className="absolute inset-4 rounded-full border border-white/10 bg-[#0B0F14]/40 backdrop-blur-sm" />
 
               {/* Refractive Highlight Arc */}
-              <div className="absolute top-6 left-10 h-12 w-24 -rotate-12 rounded-full border-t-2 border-l border-[#F0A132]/70 blur-[0.5px]" />
+              <div className="pointer-events-none absolute top-6 left-10 z-20 h-12 w-24 -rotate-12 rounded-full border-t-2 border-l border-[#F0A132]/70 blur-[0.5px]" />
 
-              {/* Doodle Placeholder Text */}
-              <div className="relative z-20 flex flex-col items-center justify-center text-center">
-                <span className="font-mono text-xs font-semibold tracking-wider text-[#F0A132] uppercase">
-                  Doodle will be here
-                </span>
-                <span className="mt-1 text-[11px] text-[#AAB2C0]/60">
-                  Animated Lens Character Slot
-                </span>
+              {/* Optical Lens Photography */}
+              <div className="relative z-10 h-52 w-52 overflow-hidden rounded-full border border-[#F0A132]/40 shadow-[0_0_30px_rgba(240,161,50,0.2)]">
+                <Image
+                  src="/lenses/glass.jpeg"
+                  alt="DrishX precision optical lens"
+                  fill
+                  sizes="208px"
+                  priority
+                  className="object-cover"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-[#0B0F14]/80 via-transparent to-transparent" />
               </div>
 
-              {/*
-              <svg
-                aria-label="DrishX Doodle Mascot"
-                className="relative z-20 h-48 w-48"
-                fill="none"
-                viewBox="0 0 200 200"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <circle
-                  cx="100"
-                  cy="100"
-                  fill="#0B0F14"
-                  fillOpacity="0.92"
-                  r="54"
-                  stroke="#F0A132"
-                  strokeWidth="2.5"
-                />
-                <path
-                  d="M72 70 A 42 42 0 0 1 128 70"
-                  stroke="rgba(240, 161, 50, 0.45)"
-                  strokeLinecap="round"
-                  strokeWidth="2"
-                />
-                <g stroke="#EAF0FA" strokeLinecap="round" strokeWidth="2.2">
-                  <circle cx="83" cy="95" r="14" stroke="#EAF0FA" />
-                  <circle cx="117" cy="95" r="14" stroke="#EAF0FA" />
-                  <path d="M97 93 Q 100 89 103 93" />
-                  <line x1="69" x2="65" y1="95" y2="95" />
-                  <line x1="131" x2="135" y1="95" y2="95" />
-                </g>
-                <circle cx="83" cy="95" fill="#F0A132" r="3.5" />
-                <circle cx="117" cy="95" fill="#F0A132" r="3.5" />
-                <circle cx="81.5" cy="93.5" fill="#FFFFFF" r="1" />
-                <circle cx="115.5" cy="93.5" fill="#FFFFFF" r="1" />
-                <path
-                  d="M92 118 Q 100 126 108 118"
-                  stroke="#F0A132"
-                  strokeLinecap="round"
-                  strokeWidth="2.6"
-                />
-                <path
-                  d="M46 108 Q 32 94 36 78"
-                  stroke="#AAB2C0"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2.4"
-                />
-                <path
-                  d="M36 78 L 32 80"
-                  stroke="#AAB2C0"
-                  strokeLinecap="round"
-                  strokeWidth="2.4"
-                />
-                <path
-                  d="M36 78 L 38 72"
-                  stroke="#AAB2C0"
-                  strokeLinecap="round"
-                  strokeWidth="2.4"
-                />
-                <path
-                  d="M154 108 Q 166 116 172 102"
-                  stroke="#AAB2C0"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2.4"
-                />
-                <circle cx="174" cy="98" r="6" stroke="#F0A132" strokeWidth="1.8" />
-                <line
-                  stroke="#AAB2C0"
-                  strokeLinecap="round"
-                  strokeWidth="2"
-                  x1="172"
-                  x2="167"
-                  y1="102"
-                  y2="108"
-                />
-              </svg>
-              */}
-
               {/* Axis indicator */}
-              <span className="absolute bottom-3 font-mono text-[10px] tracking-widest text-[#F0A132]/80">
+              <span className="absolute bottom-3 z-20 rounded-full bg-[#0B0F14]/75 px-2.5 py-0.5 font-mono text-[10px] tracking-widest text-[#F0A132]/90 backdrop-blur-sm">
                 AXIS: 180° · SPH: -2.75
               </span>
             </div>

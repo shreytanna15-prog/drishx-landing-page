@@ -1,6 +1,7 @@
 "use client"
 
 import * as React from "react"
+import Image from "next/image"
 import { ArrowRight, ChevronRight, PenTool } from "lucide-react"
 import { cn } from "@workspace/ui/lib/utils"
 
@@ -16,6 +17,7 @@ interface LensCategory {
   coating: string
   description: string
   note: string
+  image: string
 }
 
 const CATEGORIES: LensCategory[] = [
@@ -31,6 +33,7 @@ const CATEGORIES: LensCategory[] = [
     coating: "Super Hydrophobic + AR Warm Gold",
     description: "Standard diameter blanks with factory-aligned optical center and hydrophobic hard coat.",
     note: "Ready in bulk pairs straight to dispensary tray",
+    image: "/lenses/singlevision.jpeg",
   },
   {
     id: "blue-cut",
@@ -44,6 +47,7 @@ const CATEGORIES: LensCategory[] = [
     coating: "Warm Amber Blue-Filter + Electrostatic Shield",
     description: "High-clarity 420nm blue light absorption monomer with crisp amber glare suppression.",
     note: "Optimal for computer users and high-illumination counters",
+    image: "/lenses/colors.jpeg",
   },
   {
     id: "progressive",
@@ -57,6 +61,7 @@ const CATEGORIES: LensCategory[] = [
     coating: "Digital Point-by-Point Freeform Hard Coat",
     description: "Back-surface digital freeform geometry calculated per prescription for zero swim effect.",
     note: "Prescription corridor laser-engraved with micro alignment dots",
+    image: "/lenses/progressive.jpeg",
   },
   {
     id: "custom-rx",
@@ -70,6 +75,7 @@ const CATEGORIES: LensCategory[] = [
     coating: "Multi-layer Anti-Reflective + Diamond Hydrophobic",
     description: "Specialized lab generators for high-power prescriptions, slab-off, and heavy prism corrections.",
     note: "Individually calipered and stress-tested before dispatch",
+    image: "/lenses/rxorders.jpeg",
   },
 ]
 
@@ -182,28 +188,26 @@ export function CatalogSection() {
 
             {/* Centerpiece Optical Graphic & Notes */}
             <div className="relative z-10 flex flex-col items-center justify-center gap-8 py-8 md:flex-row">
-              {/* Rotating Lens Graphic with Doodle Placeholder */}
+              {/* Rotating Lens Graphic with Real Lens Photography */}
               <div className="relative flex h-56 w-56 items-center justify-center">
                 <div className="absolute inset-0 animate-[spin_60s_linear_infinite] rounded-full border border-[#F0A132]/30" />
                 <div className="absolute inset-3 rounded-full border border-dashed border-white/20" />
-                <div className="relative flex h-44 w-44 flex-col items-center justify-center rounded-full border-2 border-[#F0A132]/60 bg-[#0B0F14]/80 shadow-[0_0_25px_rgba(240,161,50,0.2)]">
+                <div className="relative flex h-44 w-44 flex-col items-center justify-center overflow-hidden rounded-full border-2 border-[#F0A132]/60 bg-[#0B0F14]/80 shadow-[0_0_25px_rgba(240,161,50,0.2)]">
+                  <Image
+                    src={active.image}
+                    alt={`${active.title} optical lens`}
+                    fill
+                    sizes="176px"
+                    className="object-cover"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-[#0B0F14]/75 via-transparent to-transparent" />
                   {/* Subtle crosshairs */}
-                  <div className="absolute inset-x-0 top-1/2 h-px bg-[#F0A132]/30" />
-                  <div className="absolute inset-y-0 left-1/2 w-px bg-[#F0A132]/30" />
+                  <div className="pointer-events-none absolute inset-x-0 top-1/2 h-px bg-[#F0A132]/25" />
+                  <div className="pointer-events-none absolute inset-y-0 left-1/2 w-px bg-[#F0A132]/25" />
                   {/* Arc reflection */}
-                  <div className="absolute top-3 left-6 h-8 w-16 -rotate-12 rounded-full border-t border-l border-[#F0A132]/70 blur-[0.5px]" />
+                  <div className="pointer-events-none absolute top-3 left-6 h-8 w-16 -rotate-12 rounded-full border-t border-l border-[#F0A132]/70 blur-[0.5px]" />
 
-                  {/* Doodle Placeholder Text */}
-                  <div className="relative z-10 flex flex-col items-center justify-center text-center">
-                    <span className="font-mono text-xs font-semibold tracking-wider text-[#F0A132] uppercase">
-                      Doodle
-                    </span>
-                    <span className="mt-0.5 text-[9px] text-[#AAB2C0]/60">
-                      will be here
-                    </span>
-                  </div>
-
-                  <span className="absolute bottom-2 font-mono text-[9px] text-[#F0A132]/80">
+                  <span className="relative z-10 mt-auto mb-2 rounded-full bg-[#0B0F14]/80 px-2 py-0.5 font-mono text-[9px] text-[#F0A132]/90 backdrop-blur-sm">
                     Ø 70/75mm
                   </span>
                 </div>
