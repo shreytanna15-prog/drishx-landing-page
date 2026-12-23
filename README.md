@@ -19,3 +19,8 @@ To use the components in your app, import them from the `ui` package.
 ```tsx
 import { Button } from "@workspace/ui/components/button";
 ```
+
+## Routes & Contact API
+
+- Legal routes: `/privacy` and `/terms`
+- Contact form submits to `NEXT_PUBLIC_BACKEND_URL/api/contact` (`drishx-admin-backend`)
