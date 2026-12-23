@@ -7,6 +7,7 @@ export interface LegalSection {
   id: string
   title: string
   paragraphs: string[]
+  bullets?: string[]
 }
 
 interface LegalPageShellProps {
@@ -63,6 +64,13 @@ export function LegalPageShell({
                           {paragraph}
                         </p>
                       ))}
+                      {section.bullets && section.bullets.length > 0 ? (
+                        <ul className="list-disc space-y-2 pl-5 text-base leading-relaxed text-[#AAB2C0] marker:text-[#F0A132]">
+                          {section.bullets.map((item, index) => (
+                            <li key={`${section.id}-bullet-${index}`}>{item}</li>
+                          ))}
+                        </ul>
+                      ) : null}
                     </div>
                   </section>
                 ))}

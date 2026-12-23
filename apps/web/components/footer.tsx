@@ -25,10 +25,10 @@ export function Footer() {
             orders@drishx.com
           </a>
           <div className="flex flex-wrap gap-5 text-xs text-[#AAB2C0]">
-            <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy-policy">
+            <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy">
               Privacy Policy
             </Link>
-            <Link className="transition-colors hover:text-[#EAF0FA]" href="/terms-and-conditions">
+            <Link className="transition-colors hover:text-[#EAF0FA]" href="/terms">
               Terms &amp; Conditions
             </Link>
           </div>

@@ -28,10 +28,10 @@ export function Navbar() {
           <a className="transition-colors hover:text-[#EAF0FA]" href="#wholesale-contact">
             Contact
           </a>
-          <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy-policy">
+          <Link className="transition-colors hover:text-[#EAF0FA]" href="/privacy">
             Privacy Policy
           </Link>
-          <Link className="transition-colors hover:text-[#EAF0FA]" href="/terms-and-conditions">
+          <Link className="transition-colors hover:text-[#EAF0FA]" href="/terms">
             Terms &amp; Conditions
           </Link>
         </nav>
